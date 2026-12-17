@@ -4,11 +4,11 @@ title: "Projects"
 
 ::: {.card .mb-4}
 ::: {.card-body}
-### Belajar Bahasa Indonesia
+### 印尼语摸鱼卡 (Indonesian flashcards)
 
-A daily Indonesian practice app I built while studying with *Wisma Bahasa Buku 1A*: spaced-repetition vocabulary, grammar drills, listening, speaking, reading and writing exercises, with AI feedback on my answers.
+A bite-sized Indonesian flashcard app I built for practicing in spare moments, with audio, a Chinese/English interface, and progress that syncs across my devices.
 
-[Open the app](https://claude.ai/artifact/FsY4uPzTC7U1w42tRMAgVz){.btn .btn-primary}
+[Open the app](https://xilinfan.github.io/indonesian-cards/){.btn .btn-primary}
 :::
 :::
 
