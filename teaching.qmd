@@ -1,0 +1,8 @@
+---
+title: "Teaching"
+---
+
+## Teaching assistant
+
+- **[Course code]: [Course name]**, [University], [Term, Year]
+- **[Course code]: [Course name]**, [University], [Term, Year]

@@ -1,0 +1,23 @@
+---
+title: "Projects"
+---
+
+::: {.card .mb-4}
+::: {.card-body}
+### Belajar Bahasa Indonesia
+
+A daily Indonesian practice app I built while studying with *Wisma Bahasa Buku 1A*: spaced-repetition vocabulary, grammar drills, listening, speaking, reading and writing exercises, with AI feedback on my answers.
+
+[Open the app](https://claude.ai/artifact/FsY4uPzTC7U1w42tRMAgVz){.btn .btn-primary}
+:::
+:::
+
+::: {.card .mb-4}
+::: {.card-body}
+### Bay Area camping map
+
+An interactive map of campsites around the San Francisco Bay Area that I put together for planning camping trips.
+
+[Open the map](https://claude.ai/artifact/Qzf13dhACDoGvSZFkXzVWh){.btn .btn-primary}
+:::
+:::

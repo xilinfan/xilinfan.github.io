@@ -1,0 +1,19 @@
+---
+title: "Research"
+---
+
+## Working papers
+
+::: {.paper}
+[Paper Title]{.title}  
+with [Coauthor Name]  
+[One-sentence abstract or summary.]  
+[[PDF](files/paper1.pdf)]{.links}
+:::
+
+## Work in progress
+
+::: {.paper}
+[Project Title]{.title}  
+[Short description.]
+:::

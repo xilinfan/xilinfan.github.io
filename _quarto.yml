@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Xilin Fan"
+  site-url: "https://xilinfan.github.io"
+  description: "Personal academic website of Xilin Fan"
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - icon: github
+        href: https://github.com/xilinfan
+        aria-label: GitHub
+  page-footer:
+    center: "© 2026 Xilin Fan · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true

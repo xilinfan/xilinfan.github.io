@@ -1,0 +1,17 @@
+---
+title: "Xilin Fan"
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/xilinfan
+---
+
+I study comparative politics, with a focus on China and Southeast Asia.
+
+## Research interests
+
+- Comparative politics
+- Chinese politics
+- Southeast Asian politics
